@@ -3,4 +3,4 @@
 
 ***
 
-<p align="center">MogiiBot3 | Developed by @MythicalCuddles | MythicalCuddlesXYZ </p>
+<p align="center">DiscordBot | Developed by @MythicalCuddles | MythicalCuddlesXYZ </p>
