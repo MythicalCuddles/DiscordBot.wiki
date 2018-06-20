@@ -1,0 +1,41 @@
+== About the Command Format ==
+'''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
+
+; { parameter } 
+: Shows mandatory parameters
+
+; [ parameter ]
+: Shows optional parameters
+
+; ( parameter )
+: Shows aliases for the command
+
+== Server Owner Module ==
+
+; $guildprefix {prefix}
+: Set the prefix for the bot for the guild.
+
+; $setwelcome {welcome message}
+: '''Alias:''' $setwelcomemessage, $sw
+: Custom set the welcome message which is used to greet new users.
+
+; $welcomechannel {channel mention}
+: Sets the channel for the Welcome Channel.
+
+; $logchannel {channel mention}
+: Sets the channel for the Log Channel.
+
+; $togglesenpai 
+: Toggles the $senpai command.
+
+; $togglequotes 
+: Toggles the $quote command.
+
+; $togglensfwstatus
+: Toggles the NSFW status of the server, allowing NSFW commands to be used.
+
+; $rule34channel {channel mention}
+: Sets the channel that is used for rule34 gamble.
+
+; $toggleawardingcoins {channel mention}
+: Enable or disable coins being awarded in the mentioned channel.
