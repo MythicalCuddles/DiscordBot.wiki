@@ -1,3 +1,5 @@
+=== Warning: These wiki pages are outdated. Some commands may have been changed or removed. I'll update this soon with updated commands. Sorry about that. ===
+
 Commands are split into different modules to keep commands together. You can only access the commands you have permission to use on Discord. 
 
 ; [[User Commands]]
